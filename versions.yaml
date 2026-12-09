@@ -8,7 +8,7 @@ packages:
 
   oc:
     # managed by .github/workflows/update-oc.yaml (Cincinnati API)
-    version: "4.22.24"
+    version: "4.22.25"
     url: "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/${VERSION}/openshift-client-linux.tar.gz"
     extract: "oc"
     binary: oc
